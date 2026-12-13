@@ -1,0 +1,3 @@
+rank,confidence_score,ptm,iptm,has_inter_chain_clashes
+1,0.0769,0.233,0.038,No
+2,0.0733,0.229,0.034,No
